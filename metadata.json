@@ -1,0 +1,7 @@
+{
+  "name": "WanderWorld",
+  "description": "A premium, world-class travel platform for exploring luxury destinations, booking curated packages, and getting AI-powered travel recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
